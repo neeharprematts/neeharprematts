@@ -1,17 +1,25 @@
-# Hey, I'm Neehar Prem 👋
+<h1 align="center">Hey, I'm Neehar Prem 👋</h1>
 
-### Full-Stack Developer · MERN Engineer · Product Builder
+<h3 align="center">Full-Stack Developer · MERN Engineer · Product Builder</h3>
 
 I build reliable, scalable products that turn complex business workflows into simple, thoughtful experiences.
 
 Currently building at **[Atts Technologies PVT](https://atts.in/)**, where I work across frontend, backend, APIs, databases, and production systems.
 
-<p>
+<p align="center">
   <a href="mailto:neeharprem@atts.in"><img src="https://img.shields.io/badge/Email-neeharprem%40atts.in-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/neeharprematts"><img src="https://img.shields.io/badge/GitHub-neeharprematts-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-## About me
+## 📈 GitHub activity
+
+<p align="center">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=neeharprematts&hide_border=true&theme=github-dark-blue" height="165" alt="Neehar's GitHub streak">
+</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=neeharprematts&hide_border=true&theme=github-compact&area=true" width="100%" alt="Neehar's GitHub activity graph">
+
+## 👋 About me
 
 - 🧩 I enjoy solving real operational problems with clean, maintainable software.
 - 🚀 I care about performance, correctness, usability, and shipping value.
@@ -19,16 +27,16 @@ Currently building at **[Atts Technologies PVT](https://atts.in/)**, where I wor
 - 📚 I am always learning, refining systems, and improving the developer experience.
 - 🤝 I believe the best products come from strong collaboration and clear communication.
 
-## What I build
+## 🚀 What I build
 
-```text
-Business Applications  ──  Admin dashboards, reports, workflows, role-based access
-Financial Workflows    ──  Payments, balances, ledgers, reconciliation, exports
-Customer Experiences   ──  Responsive interfaces, forms, search, validation, feedback
-Backend Systems        ──  REST APIs, data modeling, integrations, reliability
-```
+| Area | What I build |
+| --- | --- |
+| **Business applications** | Admin dashboards, reports, workflows, role-based access |
+| **Financial workflows** | Payments, balances, ledgers, reconciliation, exports |
+| **Customer experiences** | Responsive interfaces, forms, search, validation, feedback |
+| **Backend systems** | REST APIs, data modeling, integrations, reliability |
 
-## Tech I work with
+## 🛠️ Tech I work with
 
 ### Frontend
 
@@ -87,11 +95,3 @@ Payment and account workflows built around validation, idempotency, audit-friend
 - Strengthening testing, observability, and production readiness.
 - Sharing useful engineering knowledge through practical projects.
 
-## GitHub activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=neeharprematts&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="Neehar's GitHub statistics">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=neeharprematts&hide_border=true&theme=transparent" height="165" alt="Neehar's GitHub streak">
-</p>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neeharprematts&hide_border=true&bg_color=00000000&color=0f766e&line=0f766e&point=111827" width="100%" alt="Neehar's GitHub activity graph">
