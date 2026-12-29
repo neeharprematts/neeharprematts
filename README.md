@@ -95,16 +95,3 @@ Payment and account workflows built around validation, idempotency, audit-friend
 </p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=neeharprematts&hide_border=true&bg_color=00000000&color=0f766e&line=0f766e&point=111827" width="100%" alt="Neehar's GitHub activity graph">
-
-## Let's connect
-
-Have an interesting product, a challenging engineering problem, or an opportunity to build something meaningful?
-
-<p>
-  <a href="mailto:neeharprem@atts.in">Send me an email</a> ·
-  <a href="https://github.com/neeharprematts">Explore our GitHub</a>
-</p>
-
-<p align="center">
-  <i>Build with purpose. Ship with care. Keep learning.</i>
-</p>
