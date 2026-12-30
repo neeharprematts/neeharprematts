@@ -4,8 +4,6 @@
 
 I build reliable, scalable products that turn complex business workflows into simple, thoughtful experiences.
 
-Currently building at **[Atts Technologies PVT](https://atts.in/)**, where I work across frontend, backend, APIs, databases, and production systems.
-
 <p align="center">
   <a href="mailto:neeharprem@atts.in"><img src="https://img.shields.io/badge/Email-neeharprem%40atts.in-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/neeharprematts"><img src="https://img.shields.io/badge/GitHub-neeharprematts-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
