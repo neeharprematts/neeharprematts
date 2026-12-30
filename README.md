@@ -12,7 +12,7 @@ I build reliable, scalable products that turn complex business workflows into si
 ## 📈 GitHub activity
 
 <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=neeharprematts&hide_border=true&theme=github-dark-blue" height="165" alt="Neehar's GitHub streak">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=neeharprematts&hide_border=true&theme=github-dark-blue" height="165" alt="Neehar's GitHub streak">
 </p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=neeharprematts&hide_border=true&theme=github-compact&area=true" width="100%" alt="Neehar's GitHub activity graph">
@@ -22,6 +22,7 @@ I build reliable, scalable products that turn complex business workflows into si
 - 🧩 I enjoy solving real operational problems with clean, maintainable software.
 - 🚀 I care about performance, correctness, usability, and shipping value.
 - 🛠️ I work comfortably across product design, frontend interfaces, backend services, and data models.
+- 🤖 I have completed work with retrieval-augmented generation (RAG) for context-grounded answers.
 - 📚 I am always learning, refining systems, and improving the developer experience.
 - 🤝 I believe the best products come from strong collaboration and clear communication.
 
@@ -33,6 +34,7 @@ I build reliable, scalable products that turn complex business workflows into si
 | **Financial workflows** | Payments, balances, ledgers, reconciliation, exports |
 | **Customer experiences** | Responsive interfaces, forms, search, validation, feedback |
 | **Backend systems** | REST APIs, data modeling, integrations, reliability |
+| **AI and knowledge systems** | Retrieval-augmented generation (RAG), document retrieval, context-grounded answers |
 
 ## 🛠️ Tech I work with
 
@@ -53,6 +55,11 @@ I build reliable, scalable products that turn complex business workflows into si
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-0F766E?style=flat-square&logo=fastapi&logoColor=white)
 
+### AI and search
+
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square&logo=openai&logoColor=white)
+![Vector Search](https://img.shields.io/badge/Vector_Search-0F766E?style=flat-square)
+
 ### Tools and workflow
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -69,27 +76,3 @@ Correctness    →  Validation, reconciliation, safe state transitions
 Scalability    →  Modular architecture, efficient queries, extensible design
 Reliability    →  Idempotency, meaningful errors, observable workflows
 User empathy   →  Fast feedback, accessible flows, fewer surprises
-```
-
-## Featured work
-
-### 💎 Jewellery and scheme management platforms
-
-Business systems for customer accounts, scheme payments, saved metal weight, balances, redemptions, reports, and exports—designed to keep financial data accurate while remaining easy for teams to operate.
-
-### 📊 Operational reporting systems
-
-Searchable, filterable report experiences with pagination, date ranges, backend-generated exports, and clear data presentation for everyday business decisions.
-
-### ⚙️ Reliable transaction workflows
-
-Payment and account workflows built around validation, idempotency, audit-friendly history, and safe handling of real-world edge cases.
-
-## What I'm focused on now
-
-- Designing scalable full-stack systems.
-- Improving data consistency in financial workflows.
-- Building interfaces that feel fast, clear, and intentional.
-- Strengthening testing, observability, and production readiness.
-- Sharing useful engineering knowledge through practical projects.
-
